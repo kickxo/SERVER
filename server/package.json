@@ -1,0 +1,17 @@
+{
+  "name": "rdp-relay-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "express-rate-limit": "^8.7.0",
+    "express-session": "^1.18.0",
+    "helmet": "^8.3.0",
+    "mongoose": "^9.9.4",
+    "ws": "^8.21.3"
+  }
+}

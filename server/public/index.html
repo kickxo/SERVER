@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Puzzle Access</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-white min-h-screen flex items-center justify-center">
+
+<div class="w-full max-w-3xl p-6">
+
+<div class="bg-slate-900 border border-slate-700 rounded-2xl p-8 shadow-xl">
+
+<h1 class="text-4xl font-bold text-center mb-6">
+Verification Puzzle
+</h1>
+
+<p class="text-slate-400 text-center mb-6">
+Solve the code puzzle to enter dashboard
+</p>
+
+<textarea
+id="codeInput"
+class="w-full h-56 bg-slate-950 border border-slate-700 rounded-xl p-4 outline-none focus:border-blue-500"
+placeholder="Enter code..."
+></textarea>
+
+<button
+id="verifyBtn"
+class="w-full mt-4 bg-blue-600 hover:bg-blue-700 transition rounded-xl py-4 font-semibold"
+>
+Verify
+</button>
+
+<p
+id="message"
+class="text-center mt-4 text-red-400"
+></p>
+
+</div>
+
+</div>
+
+<script src="/app.js"></script>
+
+</body>
+</html>
