@@ -9,6 +9,8 @@ require("dotenv").config();
 const Device = require("./models/Device");
 const crypto = require("crypto");
 const session = require("express-session"); // Step 1
+const previews = new Map();
+
 
 mongoose
   .connect(process.env.MONGO_URI)
@@ -259,8 +261,20 @@ setInterval(async () => {
 
 
 
-app.get("/test", (req, res) => {
-  res.send("Server works");
+// app.get("/test", (req, res) => {
+//   res.send("Server works");
+// });
+
+
+app.get("/preview/:deskId.jpg", (req, res) => {
+  const img = previews.get(req.params.deskId);
+
+  if (!img) {
+    return res.status(404).end();
+  }
+
+  res.set("Content-Type", "image/jpeg");
+  res.send(img);
 });
 
 
