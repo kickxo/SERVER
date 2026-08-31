@@ -257,4 +257,11 @@ setInterval(async () => {
   }
 }, 60 * 60 * 1000);
 
+
+
+app.get("/test", (req, res) => {
+  res.send("Server works");
+});
+
+
 server.listen(PORT, () => console.log(`Server running on ${PORT}`));
